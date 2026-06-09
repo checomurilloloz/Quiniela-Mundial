@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    { "source": "/api/matches", "destination": "/api/matches" }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ]
+}
